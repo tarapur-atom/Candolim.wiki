@@ -25,4 +25,8 @@
 * API testing, collection in Postman
 * SCRUM planning, roadmap, backlog, tickets/issues and execution using JIRA
 
+
+### Reference & notes: 
+
+AWS data architecture
 ![image](https://user-images.githubusercontent.com/106875161/172800302-03924ee8-b7fe-4c23-ba9e-180247eb7bdd.png)
