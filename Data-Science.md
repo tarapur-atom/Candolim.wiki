@@ -1,3 +1,6 @@
+# Data Science Tutorials 
+* TensorFlow, Keras, etc. (https://github.com/donnemartin/data-science-ipython-notebooks) 
+
 # Machine Learning Resources
 
 * Microsoft ML for beginners tutorial (https://github.com/microsoft/ML-For-Beginners) 
