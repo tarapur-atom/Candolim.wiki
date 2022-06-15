@@ -3,6 +3,7 @@
 ## To learn 
 * SAFe agile 
 * Jupyter, Google CoLab
+* R (via Anaconda)
 * TensorFlow
 * Google BigQuery
 * AWS data architecture and analysis - Kinesis, Kibana
