@@ -11,8 +11,14 @@
 * StrAPI (https://strapi.io/tutorials)
 * G-sheet query language 
 * Snowflake
+* Statistical modelling - regression techniques, parametric and non-parametric algos, time series techniques
+* Alteryx - data prep tool
+* Open source data prep tools - Presto, Apache Superset
 
 ## In-progress
+* Power BI Admin - Power BI service, on-premis report server, SQL report server, on-prem data gateway
+* Power BI API
+* Power BI report server back-end - report server repository and logging to gather metrics and improve performance 
 * MySQL
 * python
 * Tableau
@@ -21,6 +27,7 @@
 * FIGMA UI wireframe design 
 * JIRA tutorials 
 * Google BigQuery - ANSI SQL, Explore with data studio 
+* Other MS apps - Power apps, Power automate  
 
 ## Done 
 * Power BI 
