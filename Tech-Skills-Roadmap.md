@@ -5,6 +5,7 @@
 * Jupyter, Google CoLab
 * R (via Anaconda)
 * TensorFlow
+* Hadoop, Hive, Pig
 * Google BigQuery
 * AWS data architecture and analysis - Kinesis, Kibana
 * StrAPI (https://strapi.io/tutorials)
