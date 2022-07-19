@@ -20,3 +20,7 @@
 7
 8
 9 
+
+# map() function
+* Consider above function for square of a number 'x'. Now if we want to run this function through a sequence, we need a for loop. This can be shortened with a map function as follows: 
+* format - map(function_name,sequence_name), eg. map(square,sequence)
