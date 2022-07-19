@@ -6,12 +6,12 @@
 dense data arrays in Python.
   * Pandas - This library provides the DataFrame object for efficient storage and manipulation
 of labeled/columnar data in Python.
-  * Matplotlib - This library provides capabilities for a flexible range of data visualizations in
+  * Matplotlib - This library provides capabilities for a flexible range of data visualisations in
 Python.
   * Scikit-Learn - This library provides efficient and clean Python implementations of the most
 important and established machine learning algorithms.
 
-# Python Data Science Handbook 
+# Python Data Science Books 
 * https://media.indianpdf.com/visitors-uploaded/Python-Data-Science-Handbook-Jake-VanderPlas-indianpdf.com_-PDF-Book-Online-Download-Free.pdf 
 
 # Data Science Tutorials 
