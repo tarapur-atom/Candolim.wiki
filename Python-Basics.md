@@ -30,3 +30,7 @@
 * Consider a function for square of a number 'x'. The function is defined as square(x)
 * lambda x : x**2   # works the same way as defining a function, but is shorter. 
 * lambda is a dynamic expression that solves a problem without defining a function. 
+
+# Methods
+* s = 'My name is khan'
+* check s. (use tab) and check methods such as upper, lover, split, etc. 
