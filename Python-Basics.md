@@ -22,5 +22,11 @@
 9 
 
 # map() function
-* Consider above function for square of a number 'x'. Now if we want to run this function through a sequence, we need a for loop. This can be shortened with a map function as follows: 
+* Consider function for square of a number 'x'. The function is defined as square(x). Now if we want to run this function through a sequence, we need a for loop. This can be shortened with a map function as follows: 
 * format - map(function_name,sequence_name), eg. map(square,sequence)
+
+# lambda expression
+* While creating a function, there are 3 elements - define, pass a variable, return a value. A lambda expression shortens this syntax of function writing and is used as follows: 
+* Consider a function for square of a number 'x'. The function is defined as square(x)
+* lambda x : x**2   # works the same way as defining a function, but is shorter. 
+* lambda is a dynamic expression that solves a problem without defining a function. 
