@@ -33,4 +33,4 @@
 
 # Methods
 * s = 'My name is khan'
-* check s. (use tab) and check methods such as upper, lover, split, etc. 
+* check s. (use tab) and check methods such as upper, lower, split, pop, etc. 
