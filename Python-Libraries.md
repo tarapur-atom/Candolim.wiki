@@ -2,7 +2,7 @@
 * numpy is linear algebra library for Python, the reason it is so important for Data Science with Python is that almost all of the libraries in the PyData Ecosystem rely on NumPy as one of their main building blocks. Numpy is also incredibly fast, as it has bindings to C libraries.. Some of the most important aspects of Numpy are vectors, arrays, matrices, and number generation.
 * StackOverflow posts - https://stackoverflow.com/questions/993984/what-are-the-advantages-of-numpy-over-regular-python-lists 
 
-#Pandas
+# Pandas
 * pandas - data processing, CSV file I/O (e.g. pd.read_csv)
   * pd.merge - 
   * pd.pivot_table - 
