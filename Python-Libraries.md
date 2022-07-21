@@ -4,7 +4,7 @@
 * Vectors are strictly 1-d arrays and matrices are 2-d (but you should note a matrix can still have only one row or one column). Use np.array(vector(list) or matrix(lists in list))
 * Built-in Methods - There are lots of built-in ways to generate Arrays
   * arange - Return evenly spaced values within a given interval. np.arange(0,3) returns array([0,1,2]). np.arange(0,10,3) returns an array with range o to 10 with width of 3, i.e. array([0,3,6,9])
-* zeros and ones - Generate arrays of zeros or ones. np.zero() / np.ones()
+  * zeros and ones - Generate arrays of zeros or ones. np.zero() / np.ones()
 
 # Pandas
 * pandas - data processing, CSV file I/O (e.g. pd.read_csv)
