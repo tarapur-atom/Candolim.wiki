@@ -10,7 +10,7 @@
   * array_name.random.(choose a method)
   * array_name.reshape(rows, columns)
   * array_name.min(), array_name.max() give min and max value in an array
-  * array_name.argmin() gives index value of the min value in an array. same for max value. 
+  * array_name.argmin() gives position of the min value in an array. same for max value. 
 
 # Pandas
 * pandas - data processing, CSV file I/O (e.g. pd.read_csv)
