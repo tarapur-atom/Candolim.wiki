@@ -27,3 +27,4 @@ These indicators are aggregated over time and viewed as a percentile over median
 
 ## References 
 * https://sre.google/sre-book/table-of-contents/
+* David Blank Edelman talk
