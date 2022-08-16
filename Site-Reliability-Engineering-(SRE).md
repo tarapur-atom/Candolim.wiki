@@ -10,7 +10,7 @@
 * Measuring availability - Service level indicators (SLIs) 
   * Request latency
   * Batch throughput
-  * Failure per request
+  * Failures per request
   * SLIs are used by SRE and product teams 
 These indicators are aggregated over time and viewed as a percentile over median or ratios. 
 * SLOs
@@ -21,6 +21,9 @@ These indicators are aggregated over time and viewed as a percentile over median
   * A commercial agreement between customer and service provider about what service levels are acceptable and what happens if they are not met. 
 * SLAs are used by sales and customer teams 
 * SLIs drive SLO which inform SLAs
+* Measuring Reliability: 
+![WhatsApp Image 2022-08-16 at 1 27 21 PM](https://user-images.githubusercontent.com/106875161/184952598-c499fe5b-d3d4-4153-925a-1a33bced171c.jpeg)
+
 
 ## References 
 * https://sre.google/sre-book/table-of-contents/
