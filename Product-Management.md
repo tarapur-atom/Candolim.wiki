@@ -15,3 +15,6 @@ https://lnkd.in/eT8u3zi4
 
 5. Strategy and Tactics for a B2C company to add B2B offerings (Case Study on Coursera)
 https://lnkd.in/gCtujKTH
+
+# Building Product Strategy - Gibson Biddle
+https://gibsonbiddle.medium.com/intro-to-product-strategy-60bdf72b17e3 
