@@ -22,6 +22,7 @@
 * MySQL
 * python
 * Experience on the Azure Data Stack (Databricks, HD Insight, Pig/Kafka/Hive/Spark, CosmosDB and SQL Data Warehouse)
+* cloud computing services and infrastructure in the data space (e.g. Azure ADLS, HD Insight, Databricks, AWS S3, AWS Glue, Elastic MapReduce, etc.) and awareness of considerations for building scalable, distributed systems
 * Tableau
 * Anaconda data platform 
 * REST API development
