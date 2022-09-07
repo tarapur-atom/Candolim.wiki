@@ -21,6 +21,7 @@
 * Power BI report server back-end - report server repository and logging to gather metrics and improve performance 
 * MySQL
 * python
+* Experience on the Azure Data Stack (Databricks, HD Insight, Pig/Kafka/Hive/Spark, CosmosDB and SQL Data Warehouse)
 * Tableau
 * Anaconda data platform 
 * REST API development
