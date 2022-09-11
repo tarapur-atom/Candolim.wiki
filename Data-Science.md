@@ -1,3 +1,6 @@
+# Activities in data roles
+1. Data sourcing strategy and tools
+
 # Notes: 
 * Data science is an interdisciplinary subject where one needs a combination of statistical analysis, computer science and domain expertise. 
 * Fundamental packages and libraries: 
