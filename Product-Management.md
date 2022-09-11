@@ -31,7 +31,7 @@ https://gibsonbiddle.medium.com/intro-to-product-strategy-60bdf72b17e3
   * Engagement - monthly retention, acquisitions
   * Growth - YoY, MoM growth in users, revenue, etc. 
 
-## ****𝐓𝐡𝐞 𝐛𝐞𝐬𝐭 𝐰𝐚𝐲 𝐭𝐨 𝐰𝐫𝐢𝐭𝐞 𝐚𝐧 𝐞𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞 𝐏𝐑𝐃 - 𝐏𝐫𝐨𝐝𝐮𝐜𝐭 𝐑𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭 𝐃𝐨𝐜𝐮𝐦𝐞𝐧𝐭 𝐟𝐨𝐫 𝐚𝐧𝐲 𝐟𝐞𝐚𝐭𝐮𝐫𝐞 𝐲𝐨𝐮 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 :)****
+# 𝐓𝐡𝐞 𝐛𝐞𝐬𝐭 𝐰𝐚𝐲 𝐭𝐨 𝐰𝐫𝐢𝐭𝐞 𝐚𝐧 𝐞𝐟𝐟𝐞𝐜𝐭𝐢𝐯𝐞 𝐏𝐑𝐃 - 𝐏𝐫𝐨𝐝𝐮𝐜𝐭 𝐑𝐞𝐪𝐮𝐢𝐫𝐞𝐦𝐞𝐧𝐭 𝐃𝐨𝐜𝐮𝐦𝐞𝐧𝐭
 
 Step 1 : As you get enough understanding about the requirements by jotting them down in a google doc in an unstructured manner by talking to stake holders / users etc .
 
