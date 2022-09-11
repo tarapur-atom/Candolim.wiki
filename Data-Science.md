@@ -1,6 +1,6 @@
 # Activities in data roles
 1. Data sourcing strategy and tools
-2. Data analysis
+2. Data analysis:
   * Identifying dependent and independent variables, Correlation, regression, 
   * Backward elimination / forward elimination
 
