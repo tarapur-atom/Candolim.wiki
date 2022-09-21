@@ -8,8 +8,6 @@
 # Notes & Definitions: 
 * Data warehouse - a database where data from different sources is combined and formatted to be used for data analysis and reporting purposes. 
 * ETL - Extract, Transform and Load. This is the process of getting source data into data warehouse. 
-![image](https://user-images.githubusercontent.com/106875161/191551500-93d5ae89-4a13-471f-949a-c98ab9481fe2.png)
-
 * Data science is an interdisciplinary subject where one needs a combination of statistical analysis, computer science and domain expertise. 
 * Fundamental packages and libraries: 
   * IPython and Jupyter - These packages provide the computational environment in which many Pythonusing data scientists work.
