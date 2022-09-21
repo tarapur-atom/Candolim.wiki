@@ -1,21 +1,17 @@
-# Product Management
-
-## To learn 
-* SAFe agile 
+# To learn 
+* Spark
+* Snowflake
+* Open source data prep tools - Presto, Apache Superset
+* Kafka, RabbitMQ
 * Jupyter, Google CoLab
-* R (via Anaconda)
-* TensorFlow
-* Hadoop, Hive, Pig
+* Hadoop
 * Google BigQuery
 * AWS data architecture and analysis - Kinesis, Kibana
 * StrAPI (https://strapi.io/tutorials)
-* G-sheet query language 
-* Snowflake
 * Statistical modelling - regression techniques, parametric and non-parametric algos, time series techniques
 * Alteryx - data prep tool
-* Open source data prep tools - Presto, Apache Superset
 
-## In-progress
+# In-progress
 * Power BI Admin - Power BI service, on-premis report server, SQL report server, on-prem data gateway
 * Power BI API
 * Power BI report server back-end - report server repository and logging to gather metrics and improve performance 
@@ -31,10 +27,11 @@
 * Google BigQuery - ANSI SQL, Explore with data studio 
 * Other MS apps - Power apps, Power automate  
 
-## Done 
-* Power BI 
+# Completed 
+* Power BI visualization
 * API testing, collection in Postman
 * SCRUM planning, roadmap, backlog, tickets/issues and execution using JIRA
+* Figma
 
 
 ### Reference & notes: 
