@@ -23,6 +23,12 @@ important and established machine learning algorithms.
 # Python Data Science Books 
 * https://media.indianpdf.com/visitors-uploaded/Python-Data-Science-Handbook-Jake-VanderPlas-indianpdf.com_-PDF-Book-Online-Download-Free.pdf 
 
+# Snowflake Data warehousing
+* https://docs.snowflake.com/en/user-guide/data-load-transform.html#supported-functions 
+* Pricing - depends on 2 factors: Storage (credits per TB per min of usage) and Computing Resources (servers per month, clusters can be added) 
+* Database -> Schema -> stages (external (S3/GCP/Azure or internal)
+* loading data - Copy from stages 
+
 # Data Science Tutorials 
 * TensorFlow, Keras, etc. (https://github.com/donnemartin/data-science-ipython-notebooks) 
 
