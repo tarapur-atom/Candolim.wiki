@@ -10,6 +10,7 @@
 * StrAPI (https://strapi.io/tutorials)
 * Statistical modelling - regression techniques, parametric and non-parametric algos, time series techniques
 * Alteryx - data prep tool
+* Data Governance concepts (Data Dictionary, Lineage, Quality, etc.) and tools
 
 # In-progress
 * Power BI Admin - Power BI service, on-premis report server, SQL report server, on-prem data gateway
