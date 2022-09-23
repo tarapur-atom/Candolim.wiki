@@ -30,7 +30,8 @@ important and established machine learning algorithms.
 * loading data - Copy from stages 
 
 # Kafka - data streams queuing, storage and processing
-* Topic name, Partition number, Partition offset number  
+* Topic name, Partition number, Partition offset number 
+![](https://drive.google.com/drive/my-drive?ths=true) 
 
 # Data Science Tutorials 
 * TensorFlow, Keras, etc. (https://github.com/donnemartin/data-science-ipython-notebooks) 
