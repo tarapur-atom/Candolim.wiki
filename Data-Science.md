@@ -31,6 +31,7 @@ important and established machine learning algorithms.
 
 # Kafka - data streams queuing, storage and processing
 * Topic name, Partition number, Partition offset number 
+* https://github.com/LearningJournal/Apache-Kafka-For-Absolute-Beginners.git 
 
 # Data Science Tutorials 
 * TensorFlow, Keras, etc. (https://github.com/donnemartin/data-science-ipython-notebooks) 
